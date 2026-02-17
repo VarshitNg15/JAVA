@@ -14,3 +14,20 @@ Why Spring:
     - Simple
     - Testable
     - Loose coupling
+
+IoC(Inversion of Control):
+    - Principle
+    - Managing the lifecycle of object from creation to deletion.
+
+Dependency Injection:
+    - The implemention of IoC.
+    Types:
+        1. Constructor Injection
+        2. Setter Injection
+        3. Field Injection(Not recc)
+
+SpringBoot:
+    - Helps with config
+    - Optionated Framework
+    - U get an embedded tomcat
+
