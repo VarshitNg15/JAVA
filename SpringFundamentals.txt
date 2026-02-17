@@ -1,0 +1,16 @@
+Java Framework:
+    - Libraries present in Java.
+    - App speed and efficiency is increased.
+    - Objects are created by the Framework.
+    - Ex: Spring, Maven, JSF, etc.
+
+Spring Framework:
+    - Open source
+    - Complete and modular framework for develop enterprise app in java.
+    - Lightweight in terms of memory.
+    - Consists multiple resources like security, unit testing etc.
+
+Why Spring:
+    - Simple
+    - Testable
+    - Loose coupling
